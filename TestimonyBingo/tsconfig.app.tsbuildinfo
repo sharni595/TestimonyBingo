@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/components/bingocard.tsx","./src/components/winmodal.tsx","./src/data/sayings.ts","./src/pages/game.tsx","./src/pages/home.tsx","./src/utils/gamelogic.ts"],"version":"5.9.3"}
